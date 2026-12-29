@@ -1,0 +1,173 @@
+Tổng quan dự án
+ Bookmark this page
+Môn học: WEB101x_2.2-A_VN - Xây dựng Website đầu tiên
+
+Assignment số: 01
+
+Tên dự án:  Xây dựng trang Digital CV
+
+Thời gian ước tính hoàn thành dự án: 6 giờ
+
+Tổng quan dự án
+
+Ở bài tập này, bạn sẽ được áp dụng các kiến thức đã học về HTML cũng như CSS để xây dựng một trang Digital CV cho chính bạn. Giao diện của trang sẽ như sau:
+
+Lưu ý: Bạn có thể sửa lại nội dung của trang Web để phù hợp với bản thân bạn. Tuy nhiên cấu trúc trang Web cần giữ nguyên giống như thiết kế.
+
+Tài nguyên
+
+Bạn sẽ cần sử dụng thư mục Stater Code ở link sau để bắt đầu làm Assignment. Thư mục này sẽ có cấu trúc như sau:
+
+
+Assignment 01 Stater
+├─ css
+│  └─ styles.css
+├─ images
+│  └─ default-avatar.png
+│─ index.html
+└─ Assignment Text.pdf
+Bao gồm 4 file chính:
+
+index.html: File HTML chứa code để tạo cấu trúc cho trang Web.
+styles.css: File CSS chứa code để tạo kiểu cho trang Web.
+images: Folder chứa các hình ảnh sẽ sử dụng trong bài Assignment.
+Assignment Text.pdf: File PDF bao gồm thiết kế của trang Web và các đoạn Text mà bạn sẽ sử dụng.
+Bạn có thể tham khảo các tài liệu sau để hỗ trợ trong việc hoàn thành bài tập:
+
+Kiến thức về các thẻ HTML ở Bài 3. Các thẻ HTML phổ biến
+Các thuộc tính CSS để tạo kiểu cho trang Web ở Phần 2. CSS cơ bản
+Kiến thức về Box model ở Bài 6. CSS - Phần 3
+Layout CSS - display: inline-block
+Unordered List as a Timeline
+How TO - Timeline
+text-transform
+font-weight
+border-bottom
+
+Hướng dẫn hoàn thành dự án
+ Bookmark this page
+Yêu cầu dự án
+
+Để hoàn thành Project, bạn cần làm theo các bước sau:
+
+1. Chỉnh sửa các Header
+
+Khi mở file Stater Code, bạn sẽ thấy giao diện hiện tại đã bao gồm Container căn giữa trang cùng với Tiêu đề của từng phần trong CV như sau:
+
+Nhiệm vụ của bạn là sẽ phát triển tiếp các đoạn code để hoàn thành dự án. Yêu cầu đầu tiên là tạo kiểu cho phần tiêu đề của từng phần. Bạn sẽ thấy mỗi phần được viết trong đoạn HTML như sau:
+
+
+<div class="section" id="target">
+	<h2 class="section-title">Mục tiêu nghề nghiệp</h2>
+	<div class="section-content"></div>
+</div>
+Bạn sẽ cần tạo kiểu cho phần tiêu đề thành như sau:
+
+
+
+Để làm được yêu cầu này, bạn sẽ cần thêm các thuộc tính CSS cho class section-title như sau:
+
+Sử dụng thuộc tính text-transform để khiến nội dung trong phần tiêu đề thành in hoa.
+Sử dụng thuộc tính font-weight để khiến nội dung trong phần tiêu đề in đậm.
+Sử dụng thuộc tính border-bottom để tạo đường viền dưới. 
+2. Xây dựng thông tin cá nhân
+
+Tiếp theo, bạn sẽ xây dựng phần đầu tiên của trang Web, đó là thông tin cá nhân.
+
+
+
+Chúng ta có thể phân tích cấu trúc của phần này như sau:
+
+
+
+Bạn cần chú ý một số tiêu chí:
+
+Phần tên (Nguyễn Văn A) sẽ cần sử dụng thẻ <h1> và màu chữ có mã là #0e2452.
+Phần hình ảnh bạn có thể tìm ở "Tài nguyên dự án". Hình ảnh này sẽ có kích thước là 113px x 113px. Để căn chỉnh hình ảnh bạn có thể sử dụng kiến thức về CSS Position trong Bài 7: Giới thiệu về CSS - Phần 4 & Các kỹ năng quan trọng của một web developer.
+Để các thẻ <div> có thể hiển thị bên cạnh nhau, bạn có thể sử dụng thuộc tính display: inline-block. Bạn có thể tìm hiểu thêm về thuộc tính này ở Bài 7: Giới thiệu về CSS - Phần 4 & Các kỹ năng quan trọng của một web developer.
+Ở dưới mỗi phần tiêu đề sẽ có một đường gạch ngang, bạn có thể sử dụng thuộc tính border để hoàn thành phần này.
+3. Xây dựng phần lý lịch
+
+Phần lý lịch này sẽ gồm nhiều phần nhỏ như sau:
+
+Học vấn
+Kinh nghiệm làm việc
+Hoạt động
+Kỹ năng
+Chứng chỉ - Giải thưởng
+Sở thích
+Các phần này sẽ có cấu trúc tương tự nhau, ví dụ như sau:
+
+
+
+Chúng ta có thể phân tích cấu trúc của phần này như sau:
+
+
+
+4. Xây dựng phần dự án
+
+Tiếp theo, bạn sẽ xây dựng đến phần thông tin của các dự án như sau: 
+
+
+
+Ở phần này, bạn sẽ sử dụng thẻ <ul>,  <li> để hiển thị ra danh sách từng thông tin của mỗi dự án. Các phần còn lại như tiêu đề, cỡ chữ sẽ giống với các phần phía trên. 
+
+5. Xây dựng Footer
+
+Tiếp theo, bạn sẽ xây dựng phần Footer hay chân trang web. Phần này đơn giản là sử dụng thẻ <ol>, <li> để tạo danh sách và thẻ <a> để tạo liên kết tới các đường dẫn tương ứng.
+
+
+
+6. Căn chỉnh cho trang Web
+
+Sau khi đã hoàn tất toàn bộ giao diện của trang Web, bạn cần căn chỉnh lại khoảng cách giữa các phần của trang. Để làm được yêu cầu này, bạn sẽ cần thêm padding hoặc margin cho từng phần sao cho mỗi phần của trang Web cách nhau hợp lý. 
+
+Gợi ý:
+
+Bạn có thể tham khảo khoảng cách ở phần "Phân tích cấu trúc" để thiết kế cho hợp lý.
+Để sử dụng padding hoặc margin, bạn có thể xem lại kiến thức ở Bài 6: Giới thiệu về CSS - Phần 3.
+7. Chỉnh sửa nội dung của CV
+
+Bạn sẽ cần thay đổi nội dung của các phần trong CV thành các thông tin của chính cá nhân bạn. Bạn chỉ có thể thay đổi về thông tin của CV, nhưng cấu trúc của CV vẫn cần giữ nguyên so với bản thiết kế đã được cung cấp.
+
+8. (Nâng cao) Bổ sung thanh thời gian
+
+Ở yêu cầu nâng cao, bạn sẽ chỉnh sửa lại phần Học vấn và Kinh nghiệm làm việc để bổ sung thêm thanh thời gian như hình ảnh dưới đây.
+
+
+
+Để hoàn thành yêu cầu này, bạn có thể làm theo các bước sau:
+
+Sử dụng thẻ <ul> và <li> để tạo danh sách ở dạng list và có bullet point.
+Thêm thuộc tính :before để tạo đường kết nối giữa các điểm.
+Bạn cũng có thể tham khảo các tài liệu sau để hoàn thành yêu cầu.
+
+Unordered List as a Timeline
+How TO - Timeline
+9. Kiểm tra lại phần hình ảnh
+
+Bạn sẽ cần kiểm tra lại xem đường dẫn của các hình ảnh trong bài làm đã đúng chưa, bạn cần chú ý là sử dụng đường dẫn tương đối thay cho các đường dẫn tuyệt đối để hình ảnh hiển thị được trển nhiều môi trường khác nhau.
+
+Nếu như bạn sử dụng Extension Live Server để chạy đoạn code thì cũng sẽ cần kiểm tra lại xem hình ảnh có được hiển thị khi mở file trực tiếp hay không. Điều này giúp đảm bảo đoạn code của bạn chạy được ổn định trên các môi trường khác nhau.
+Tiêu chí đánh giá
+ Bookmark this page
+
+STT	Tiêu chí	Map to LO	Đặc tả	Trọng số	Điểm	Bắt buộc	Loại đánh giá
+Yêu cầu chức năng
+1	Chỉnh sửa các Header	WEB101x_o3 WEB101x_o4 WEB101x_o5 WEB101x_o10	Tạo kiểu cho phần tiêu đề cho từng phần theo như thiết kế đã cung cấp.	1	1,2	Yes	Scale(0-5)
+2	Xây dựng phần thông tin cá nhân	WEB101x_o3 WEB101x_o4 WEB101x_o5 WEB101x_o10	Xây dựng được phần thông tin cá nhân và mục tiêu nghề nghiệp giống như thiết kế.	1	1,2	Yes	Scale(0-5)
+3	Xây dựng phần lý lịch	WEB101x_o3, WEB101x_o4, WEB101x_o5, WEB101x_o10	Xây dựng phần lý lịch đúng theo như thiết kế, bao gồm:
+- Học vấn
+- Kinh nghiệm làm việc
+- Hoạt động
+- Kỹ năng
+- Chứng chỉ - Giải thưởng
+- Sở thích	2	2,2	Yes	Scale(0-5)
+4	Xây dựng phần dự án	WEB101_o3 WEB101_o4 WEB101_o5 WEB101_o10	Xây dựng được phần dự án giống như thiết kế.	1	1,2	Yes	Scale(0-5)
+5	Xây dựng Footer	WEB101_o3 WEB101_o4 WEB101_o5 WEB101_o10	Xây dựng được phần Footer giống như thiết kế.	0,5	0,6	Yes	Scale(0-5)
+6	Căn chỉnh cho trang Web	WEB101_o12	Sử dụng padding và margin để căn chỉnh cho trang Web.	1	1,2	Yes	Scale(0-5)
+7	Chỉnh sửa nội dung của CV	WEB101_o2	Chỉnh sửa nội dung trang Web theo các thông tin cá nhân của người làm.	0,5	0,6	Yes	Scale(0-5)
+Yêu cầu phi chức năng
+1	Clean Code và Comment	WEB101x_o2	Các đoạn code được viết rõ ràng và có comment để giải thích một số đoạn code.	0,5	0,6	No	Scale(0-5)
+Yêu cầu nâng cao
+1	Bổ sung thanh thời gian	WEB101x_o3 WEB101x_o4 WEB101x_o5 WEB101x_o10 WEB101x_o12	Bổ sung thanh thời gian cho các phần "Học vấn" và "Kinh nghiệm làm việc" như thiết kế.	1	1,2	No	Scale(0-5)
